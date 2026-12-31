@@ -233,10 +233,6 @@ bool findRelasi(ListParent L, string jurusan, string matkul) {
     return found;
 }
 
-void showMatkulFromJurusan(ListParent L, string jurusan) {
-    showMatkul(L, jurusan);
-}
-
 void showJurusanFromMatkul(ListParent L, string matkul) {
     if (isEmpty(L)) {
         cout << "Belum ada data jurusan." << endl;
@@ -507,7 +503,7 @@ void showStatistik(ListParent L) {
 
             while (P != nullptr) {
                 if (countChildFromParent(L, P->namaJurusan) >= tinggi) {
-                    cout << "  ## ";
+                    cout << "  || ";
                 } else {
                     cout << "     ";
                 }
