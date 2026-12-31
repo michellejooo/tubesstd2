@@ -56,7 +56,6 @@ void showMatkul(ListParent L, string jurusan);
 
 // Operasi Relasi
 bool findRelasi(ListParent L, string jurusan, string matkul);
-void showMatkulFromJurusan(ListParent L, string jurusan);
 void showJurusanFromMatkul(ListParent L, string matkul);
 void showAllJurusanMatkul(ListParent L);
 void showAllMatkulJurusan(ListParent L);
